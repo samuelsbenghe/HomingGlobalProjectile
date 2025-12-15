@@ -1,0 +1,3 @@
+displayName = HomingGlobalProjectile
+author = Samuel
+version = 0.1
